@@ -1,2 +1,2 @@
 # bodega-react
-Descripcion para proyecto de bodega React
+Repositorio para proyecto de bodega React
